@@ -1,0 +1,46 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Rheidon+ Wallbox",
+        "description": "Sign in with your Rheidon+ app account.",
+        "data": {
+          "email": "Email",
+          "password": "Password",
+          "ha_url": "Home Assistant address (optional, for reference)",
+          "scan_interval": "Refresh interval (seconds)",
+          "default_current": "Default current (A)",
+          "max_current": "Maximum current (A)"
+        }
+      },
+      "select_device": {
+        "title": "Choose the charger",
+        "description": "Several chargers are linked to this account. Pick the one to add.",
+        "data": {
+          "dev_id": "Charger"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Invalid email or password.",
+      "cannot_connect": "Cannot reach the Rheidon API.",
+      "no_device": "No charger found on this account."
+    },
+    "abort": {
+      "already_configured": "This charger is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Rheidon options",
+        "data": {
+          "scan_interval": "Refresh interval (seconds)",
+          "default_current": "Default current (A)",
+          "max_current": "Maximum current (A)",
+          "ha_url": "Home Assistant address (for reference)"
+        }
+      }
+    }
+  }
+}
