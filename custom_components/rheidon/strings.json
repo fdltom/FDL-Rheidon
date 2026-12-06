@@ -1,0 +1,46 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Rheidon+ Wallbox",
+        "description": "Connecte-toi avec le compte de l'app Rheidon+.",
+        "data": {
+          "email": "Email",
+          "password": "Mot de passe",
+          "ha_url": "Adresse de Home Assistant (optionnel, pour info)",
+          "scan_interval": "Intervalle de rafraîchissement (secondes)",
+          "default_current": "Ampérage par défaut (A)",
+          "max_current": "Ampérage maximum (A)"
+        }
+      },
+      "select_device": {
+        "title": "Choisir la borne",
+        "description": "Plusieurs bornes sont liées à ce compte. Choisis celle à ajouter.",
+        "data": {
+          "dev_id": "Borne"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Email ou mot de passe incorrect.",
+      "cannot_connect": "Impossible de joindre l'API Rheidon.",
+      "no_device": "Aucune borne trouvée sur ce compte."
+    },
+    "abort": {
+      "already_configured": "Cette borne est déjà configurée."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Options Rheidon",
+        "data": {
+          "scan_interval": "Intervalle de rafraîchissement (secondes)",
+          "default_current": "Ampérage par défaut (A)",
+          "max_current": "Ampérage maximum (A)",
+          "ha_url": "Adresse de Home Assistant (pour info)"
+        }
+      }
+    }
+  }
+}
